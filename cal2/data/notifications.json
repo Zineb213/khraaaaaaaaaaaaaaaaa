@@ -1,0 +1,73 @@
+[{
+  "notif_id": 1,
+  "user_id": 2,
+  "message": "Amine a partagé l'événement 'Réunion TPIHM' avec vous",
+  "lu": false
+},
+{
+  "notif_id": 2,
+  "user_id": 2,
+  "message": "Événement partagé (modifié): 'Réunion TPIHM' par Manel",
+  "lu": false
+},
+{
+  "notif_id": 3,
+  "user_id": 4,
+  "message": "Zineb a partagé l'événement 'wtf' avec vous",
+  "lu": false
+},
+{
+  "notif_id": 4,
+  "user_id": 1,
+  "message": "Zineb a partagé l'événement 'work' avec vous",
+  "lu": false
+},
+{
+  "notif_id": 5,
+  "user_id": 4,
+  "message": "Zineb a partagé l'événement 'wtf' avec vous",
+  "lu": false
+},
+{
+  "notif_id": 6,
+  "user_id": 1,
+  "message": "Zineb a partagé l'événement 'CACA' avec vous",
+  "lu": false
+},
+{
+  "notif_id": 7,
+  "user_id": 3,
+  "message": "Zineb a partagé l'événement 'CACA' avec vous",
+  "lu": false
+},
+{
+  "notif_id": 8,
+  "user_id": 1,
+  "message": "titine a partagé l'événement 'kingdom' avec vous",
+  "lu": false
+},
+{
+  "notif_id": 9,
+  "user_id": 1,
+  "message": "titine a partagé l'événement 'KINGDOM' avec vous",
+  "lu": false
+},
+{
+  "notif_id": 10,
+  "user_id": 1,
+  "message": "Amina a partagé l'événement 'AMINA' avec vous",
+  "lu": false
+},
+{
+  "notif_id": 11,
+  "user_id": 1,
+  "message": "Zineb a partagé l'événement 'hebdo' avec vous",
+  "lu": false
+},
+{
+  "notif_id": 12,
+  "user_id": 1,
+  "message": "Zineb a partagé l'événement 'mensuel' avec vous",
+  "lu": false
+}
+]

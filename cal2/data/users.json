@@ -1,0 +1,36 @@
+[{
+  "id": 1,
+  "nom": "Manel",
+  "email": "manel@gmail.com",
+  "password": "1234",
+  "role": "admin"
+},
+{
+  "id": 2,
+  "nom": "Zineb",
+  "email": "zineb@gmail.com",
+  "password": "test",
+  "role": "user"
+},
+{
+  "id": 3,
+  "nom": "Yacine",
+  "email": "yacine@gmail.com",
+  "password": "yacine77",
+  "role": "user"
+},
+{
+  "id": 4,
+  "nom": "titine",
+  "email": "titine@gmail.com",
+  "password": "zaza",
+  "role": "user"
+},
+{
+  "id": 5,
+  "nom": "Amina",
+  "email": "amina@gmail.com",
+  "password": "1234",
+  "role": "user"
+}
+]
